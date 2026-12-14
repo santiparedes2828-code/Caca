@@ -1,0 +1,586 @@
+{
+ "words": [
+  {
+   "text": "¿Tu",
+   "start": 0.03,
+   "end": 0.189,
+   "type": "word"
+  },
+  {
+   "text": "perro",
+   "start": 0.209,
+   "end": 0.479,
+   "type": "word"
+  },
+  {
+   "text": "ladra",
+   "start": 0.499,
+   "end": 0.77,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 0.79,
+   "end": 0.949,
+   "type": "word"
+  },
+  {
+   "text": "cuanto",
+   "start": 0.969,
+   "end": 1.239,
+   "type": "word"
+  },
+  {
+   "text": "cierras",
+   "start": 1.259,
+   "end": 1.53,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 1.55,
+   "end": 1.709,
+   "type": "word"
+  },
+  {
+   "text": "puerta?",
+   "start": 1.729,
+   "end": 1.999,
+   "type": "word"
+  },
+  {
+   "text": "El",
+   "start": 2.519,
+   "end": 2.696,
+   "type": "word"
+  },
+  {
+   "text": "problema",
+   "start": 2.716,
+   "end": 3.141,
+   "type": "word"
+  },
+  {
+   "text": "empieza",
+   "start": 3.161,
+   "end": 3.585,
+   "type": "word"
+  },
+  {
+   "text": "antes…",
+   "start": 3.605,
+   "end": 3.906,
+   "type": "word"
+  },
+  {
+   "text": "porque",
+   "start": 4.299,
+   "end": 4.587,
+   "type": "word"
+  },
+  {
+   "text": "ya",
+   "start": 4.607,
+   "end": 4.777,
+   "type": "word"
+  },
+  {
+   "text": "sabe",
+   "start": 4.797,
+   "end": 5.084,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 5.104,
+   "end": 5.274,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 5.294,
+   "end": 5.463,
+   "type": "word"
+  },
+  {
+   "text": "vas.",
+   "start": 5.483,
+   "end": 5.653,
+   "type": "word"
+  },
+  {
+   "text": "Tres",
+   "start": 6.254,
+   "end": 6.484,
+   "type": "word"
+  },
+  {
+   "text": "cambios.",
+   "start": 6.504,
+   "end": 6.891,
+   "type": "word"
+  },
+  {
+   "text": "Uno:",
+   "start": 7.334,
+   "end": 7.561,
+   "type": "word"
+  },
+  {
+   "text": "practica",
+   "start": 8.056,
+   "end": 8.541,
+   "type": "word"
+  },
+  {
+   "text": "salidas",
+   "start": 8.561,
+   "end": 9.046,
+   "type": "word"
+  },
+  {
+   "text": "cortas,",
+   "start": 9.066,
+   "end": 9.411,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 9.431,
+   "end": 9.635,
+   "type": "word"
+  },
+  {
+   "text": "segundos,",
+   "start": 9.655,
+   "end": 10.14,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 10.375,
+   "end": 10.51,
+   "type": "word"
+  },
+  {
+   "text": "alárgalas",
+   "start": 10.53,
+   "end": 10.953,
+   "type": "word"
+  },
+  {
+   "text": "poco",
+   "start": 10.973,
+   "end": 11.203,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 11.223,
+   "end": 11.358,
+   "type": "word"
+  },
+  {
+   "text": "poco.",
+   "start": 11.378,
+   "end": 11.608,
+   "type": "word"
+  },
+  {
+   "text": "Dos:",
+   "start": 12.148,
+   "end": 12.546,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 12.983,
+   "end": 13.168,
+   "type": "word"
+  },
+  {
+   "text": "irte",
+   "start": 13.188,
+   "end": 13.5,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 13.52,
+   "end": 13.705,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 13.725,
+   "end": 13.91,
+   "type": "word"
+  },
+  {
+   "text": "volver,",
+   "start": 13.93,
+   "end": 14.243,
+   "type": "word"
+  },
+  {
+   "text": "nada",
+   "start": 14.263,
+   "end": 14.575,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 14.595,
+   "end": 14.78,
+   "type": "word"
+  },
+  {
+   "text": "despedidas",
+   "start": 14.8,
+   "end": 15.369,
+   "type": "word"
+  },
+  {
+   "text": "ni",
+   "start": 15.389,
+   "end": 15.574,
+   "type": "word"
+  },
+  {
+   "text": "fiestas.",
+   "start": 15.594,
+   "end": 15.907,
+   "type": "word"
+  },
+  {
+   "text": "Que",
+   "start": 16.189,
+   "end": 16.37,
+   "type": "word"
+  },
+  {
+   "text": "sea",
+   "start": 16.39,
+   "end": 16.572,
+   "type": "word"
+  },
+  {
+   "text": "aburrido.",
+   "start": 16.592,
+   "end": 17.152,
+   "type": "word"
+  },
+  {
+   "text": "Tres:",
+   "start": 17.738,
+   "end": 18.066,
+   "type": "word"
+  },
+  {
+   "text": "déjale",
+   "start": 18.509,
+   "end": 18.884,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 18.904,
+   "end": 19.059,
+   "type": "word"
+  },
+  {
+   "text": "juguete",
+   "start": 19.079,
+   "end": 19.455,
+   "type": "word"
+  },
+  {
+   "text": "con",
+   "start": 19.475,
+   "end": 19.63,
+   "type": "word"
+  },
+  {
+   "text": "comida",
+   "start": 19.65,
+   "end": 20.026,
+   "type": "word"
+  },
+  {
+   "text": "solo",
+   "start": 20.046,
+   "end": 20.311,
+   "type": "word"
+  },
+  {
+   "text": "cuando",
+   "start": 20.331,
+   "end": 20.597,
+   "type": "word"
+  },
+  {
+   "text": "sales.",
+   "start": 20.617,
+   "end": 20.882,
+   "type": "word"
+  },
+  {
+   "text": "¿Y",
+   "start": 21.389,
+   "end": 21.524,
+   "type": "word"
+  },
+  {
+   "text": "cómo",
+   "start": 21.544,
+   "end": 21.777,
+   "type": "word"
+  },
+  {
+   "text": "sabe",
+   "start": 21.797,
+   "end": 22.03,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 22.05,
+   "end": 22.186,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 22.206,
+   "end": 22.341,
+   "type": "word"
+  },
+  {
+   "text": "vas?",
+   "start": 22.361,
+   "end": 22.497,
+   "type": "word"
+  },
+  {
+   "text": "Por",
+   "start": 22.905,
+   "end": 23.108,
+   "type": "word"
+  },
+  {
+   "text": "las",
+   "start": 23.128,
+   "end": 23.331,
+   "type": "word"
+  },
+  {
+   "text": "llaves,",
+   "start": 23.351,
+   "end": 23.692,
+   "type": "word"
+  },
+  {
+   "text": "los",
+   "start": 23.712,
+   "end": 23.915,
+   "type": "word"
+  },
+  {
+   "text": "zapatos,",
+   "start": 23.935,
+   "end": 24.416,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 24.436,
+   "end": 24.638,
+   "type": "word"
+  },
+  {
+   "text": "chaqueta.",
+   "start": 24.658,
+   "end": 25.139,
+   "type": "word"
+  },
+  {
+   "text": "Tómalos",
+   "start": 25.567,
+   "end": 25.916,
+   "type": "word"
+  },
+  {
+   "text": "sin",
+   "start": 25.936,
+   "end": 26.079,
+   "type": "word"
+  },
+  {
+   "text": "salir",
+   "start": 26.099,
+   "end": 26.345,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 26.365,
+   "end": 26.509,
+   "type": "word"
+  },
+  {
+   "text": "casa,",
+   "start": 26.529,
+   "end": 26.775,
+   "type": "word"
+  },
+  {
+   "text": "varias",
+   "start": 26.964,
+   "end": 27.231,
+   "type": "word"
+  },
+  {
+   "text": "veces",
+   "start": 27.251,
+   "end": 27.517,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 27.537,
+   "end": 27.694,
+   "type": "word"
+  },
+  {
+   "text": "día,",
+   "start": 27.714,
+   "end": 27.87,
+   "type": "word"
+  },
+  {
+   "text": "hasta",
+   "start": 27.89,
+   "end": 28.157,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 28.177,
+   "end": 28.333,
+   "type": "word"
+  },
+  {
+   "text": "dejen",
+   "start": 28.353,
+   "end": 28.619,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 28.639,
+   "end": 28.796,
+   "type": "word"
+  },
+  {
+   "text": "anunciar",
+   "start": 28.816,
+   "end": 29.192,
+   "type": "word"
+  },
+  {
+   "text": "nada.",
+   "start": 29.212,
+   "end": 29.479,
+   "type": "word"
+  },
+  {
+   "text": "Estoy",
+   "start": 30.032,
+   "end": 30.289,
+   "type": "word"
+  },
+  {
+   "text": "armando",
+   "start": 30.309,
+   "end": 30.673,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 30.693,
+   "end": 30.844,
+   "type": "word"
+  },
+  {
+   "text": "guía",
+   "start": 30.864,
+   "end": 31.014,
+   "type": "word"
+  },
+  {
+   "text": "completa,",
+   "start": 31.034,
+   "end": 31.398,
+   "type": "word"
+  },
+  {
+   "text": "paso",
+   "start": 31.418,
+   "end": 31.675,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 31.695,
+   "end": 31.846,
+   "type": "word"
+  },
+  {
+   "text": "paso.",
+   "start": 31.866,
+   "end": 32.123,
+   "type": "word"
+  },
+  {
+   "text": "Comenta",
+   "start": 32.557,
+   "end": 32.883,
+   "type": "word"
+  },
+  {
+   "text": "GUÍA",
+   "start": 32.903,
+   "end": 33.037,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 33.057,
+   "end": 33.191,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 33.211,
+   "end": 33.345,
+   "type": "word"
+  },
+  {
+   "text": "aviso",
+   "start": 33.365,
+   "end": 33.692,
+   "type": "word"
+  },
+  {
+   "text": "cuando",
+   "start": 33.712,
+   "end": 33.942,
+   "type": "word"
+  },
+  {
+   "text": "esté.",
+   "start": 33.962,
+   "end": 34.192,
+   "type": "word"
+  }
+ ]
+}

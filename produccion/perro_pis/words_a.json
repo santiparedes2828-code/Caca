@@ -1,0 +1,556 @@
+{
+ "words": [
+  {
+   "text": "¿Tu",
+   "start": 0.03,
+   "end": 0.175,
+   "type": "word"
+  },
+  {
+   "text": "perro",
+   "start": 0.195,
+   "end": 0.443,
+   "type": "word"
+  },
+  {
+   "text": "sigue",
+   "start": 0.463,
+   "end": 0.711,
+   "type": "word"
+  },
+  {
+   "text": "haciendo",
+   "start": 0.731,
+   "end": 1.082,
+   "type": "word"
+  },
+  {
+   "text": "pis",
+   "start": 1.102,
+   "end": 1.247,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 1.267,
+   "end": 1.412,
+   "type": "word"
+  },
+  {
+   "text": "casa?",
+   "start": 1.432,
+   "end": 1.68,
+   "type": "word"
+  },
+  {
+   "text": "Casi",
+   "start": 2.211,
+   "end": 2.502,
+   "type": "word"
+  },
+  {
+   "text": "siempre",
+   "start": 2.522,
+   "end": 2.813,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 2.833,
+   "end": 3.004,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 3.024,
+   "end": 3.195,
+   "type": "word"
+  },
+  {
+   "text": "dos",
+   "start": 3.215,
+   "end": 3.386,
+   "type": "word"
+  },
+  {
+   "text": "errores…",
+   "start": 3.406,
+   "end": 3.817,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 4.18,
+   "end": 4.322,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 4.342,
+   "end": 4.484,
+   "type": "word"
+  },
+  {
+   "text": "segundo",
+   "start": 4.504,
+   "end": 4.848,
+   "type": "word"
+  },
+  {
+   "text": "está",
+   "start": 4.868,
+   "end": 5.112,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 5.132,
+   "end": 5.274,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 5.294,
+   "end": 5.435,
+   "type": "word"
+  },
+  {
+   "text": "armario",
+   "start": 5.455,
+   "end": 5.8,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 5.82,
+   "end": 5.962,
+   "type": "word"
+  },
+  {
+   "text": "limpieza.",
+   "start": 5.982,
+   "end": 6.326,
+   "type": "word"
+  },
+  {
+   "text": "Error",
+   "start": 6.983,
+   "end": 7.3,
+   "type": "word"
+  },
+  {
+   "text": "uno:",
+   "start": 7.32,
+   "end": 7.637,
+   "type": "word"
+  },
+  {
+   "text": "regañarlo.",
+   "start": 8.002,
+   "end": 8.659,
+   "type": "word"
+  },
+  {
+   "text": "No",
+   "start": 9.083,
+   "end": 9.227,
+   "type": "word"
+  },
+  {
+   "text": "entiende",
+   "start": 9.247,
+   "end": 9.597,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 9.617,
+   "end": 9.761,
+   "type": "word"
+  },
+  {
+   "text": "qué,",
+   "start": 9.781,
+   "end": 9.926,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 10.182,
+   "end": 10.309,
+   "type": "word"
+  },
+  {
+   "text": "aprende",
+   "start": 10.329,
+   "end": 10.639,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 10.659,
+   "end": 10.786,
+   "type": "word"
+  },
+  {
+   "text": "esconderse",
+   "start": 10.806,
+   "end": 11.208,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 11.228,
+   "end": 11.447,
+   "type": "word"
+  },
+  {
+   "text": "hacerlo.",
+   "start": 11.467,
+   "end": 11.777,
+   "type": "word"
+  },
+  {
+   "text": "Mejor:",
+   "start": 12.375,
+   "end": 12.724,
+   "type": "word"
+  },
+  {
+   "text": "sácalo",
+   "start": 13.194,
+   "end": 13.592,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 13.612,
+   "end": 13.778,
+   "type": "word"
+  },
+  {
+   "text": "despertar,",
+   "start": 13.798,
+   "end": 14.196,
+   "type": "word"
+  },
+  {
+   "text": "después",
+   "start": 14.447,
+   "end": 14.73,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 14.75,
+   "end": 14.917,
+   "type": "word"
+  },
+  {
+   "text": "comer",
+   "start": 14.937,
+   "end": 15.22,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 15.24,
+   "end": 15.406,
+   "type": "word"
+  },
+  {
+   "text": "después",
+   "start": 15.426,
+   "end": 15.709,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 15.729,
+   "end": 15.896,
+   "type": "word"
+  },
+  {
+   "text": "jugar.",
+   "start": 15.916,
+   "end": 16.199,
+   "type": "word"
+  },
+  {
+   "text": "Y",
+   "start": 16.685,
+   "end": 16.843,
+   "type": "word"
+  },
+  {
+   "text": "prémialo",
+   "start": 16.863,
+   "end": 17.242,
+   "type": "word"
+  },
+  {
+   "text": "afuera,",
+   "start": 17.262,
+   "end": 17.642,
+   "type": "word"
+  },
+  {
+   "text": "justo",
+   "start": 17.844,
+   "end": 18.12,
+   "type": "word"
+  },
+  {
+   "text": "cuando",
+   "start": 18.14,
+   "end": 18.416,
+   "type": "word"
+  },
+  {
+   "text": "termina.",
+   "start": 18.436,
+   "end": 18.825,
+   "type": "word"
+  },
+  {
+   "text": "Error",
+   "start": 19.547,
+   "end": 19.998,
+   "type": "word"
+  },
+  {
+   "text": "dos:",
+   "start": 20.018,
+   "end": 20.288,
+   "type": "word"
+  },
+  {
+   "text": "limpiar",
+   "start": 20.651,
+   "end": 20.972,
+   "type": "word"
+  },
+  {
+   "text": "con",
+   "start": 20.992,
+   "end": 21.182,
+   "type": "word"
+  },
+  {
+   "text": "amoniaco.",
+   "start": 21.202,
+   "end": 21.785,
+   "type": "word"
+  },
+  {
+   "text": "Su",
+   "start": 22.268,
+   "end": 22.388,
+   "type": "word"
+  },
+  {
+   "text": "olor",
+   "start": 22.408,
+   "end": 22.614,
+   "type": "word"
+  },
+  {
+   "text": "se",
+   "start": 22.634,
+   "end": 22.753,
+   "type": "word"
+  },
+  {
+   "text": "parece",
+   "start": 22.773,
+   "end": 23.066,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 23.086,
+   "end": 23.206,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 23.226,
+   "end": 23.345,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 23.365,
+   "end": 23.484,
+   "type": "word"
+  },
+  {
+   "text": "orina…",
+   "start": 23.504,
+   "end": 23.798,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 24.102,
+   "end": 24.232,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 24.252,
+   "end": 24.383,
+   "type": "word"
+  },
+  {
+   "text": "invita",
+   "start": 24.403,
+   "end": 24.722,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 24.742,
+   "end": 24.872,
+   "type": "word"
+  },
+  {
+   "text": "volver",
+   "start": 24.892,
+   "end": 25.117,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 25.137,
+   "end": 25.268,
+   "type": "word"
+  },
+  {
+   "text": "mismo",
+   "start": 25.288,
+   "end": 25.513,
+   "type": "word"
+  },
+  {
+   "text": "sitio.",
+   "start": 25.533,
+   "end": 25.757,
+   "type": "word"
+  },
+  {
+   "text": "Usa",
+   "start": 26.367,
+   "end": 26.612,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 26.632,
+   "end": 26.775,
+   "type": "word"
+  },
+  {
+   "text": "limpiador",
+   "start": 26.795,
+   "end": 27.143,
+   "type": "word"
+  },
+  {
+   "text": "enzimático.",
+   "start": 27.163,
+   "end": 27.714,
+   "type": "word"
+  },
+  {
+   "text": "Estoy",
+   "start": 28.291,
+   "end": 28.566,
+   "type": "word"
+  },
+  {
+   "text": "armando",
+   "start": 28.586,
+   "end": 28.974,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 28.994,
+   "end": 29.155,
+   "type": "word"
+  },
+  {
+   "text": "guía",
+   "start": 29.175,
+   "end": 29.336,
+   "type": "word"
+  },
+  {
+   "text": "completa,",
+   "start": 29.356,
+   "end": 29.744,
+   "type": "word"
+  },
+  {
+   "text": "paso",
+   "start": 29.764,
+   "end": 30.039,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 30.059,
+   "end": 30.22,
+   "type": "word"
+  },
+  {
+   "text": "paso.",
+   "start": 30.24,
+   "end": 30.515,
+   "type": "word"
+  },
+  {
+   "text": "Comenta",
+   "start": 30.904,
+   "end": 31.227,
+   "type": "word"
+  },
+  {
+   "text": "GUÍA",
+   "start": 31.247,
+   "end": 31.38,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 31.4,
+   "end": 31.532,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 31.703,
+   "end": 31.82,
+   "type": "word"
+  },
+  {
+   "text": "aviso",
+   "start": 31.84,
+   "end": 32.127,
+   "type": "word"
+  },
+  {
+   "text": "cuando",
+   "start": 32.147,
+   "end": 32.349,
+   "type": "word"
+  },
+  {
+   "text": "esté.",
+   "start": 32.369,
+   "end": 32.571,
+   "type": "word"
+  }
+ ]
+}

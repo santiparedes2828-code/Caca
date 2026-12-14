@@ -66,12 +66,23 @@ import { AnimeTeaser, animeTeaserDuration } from "./AnimeTeaser/AnimeTeaser";
 import { Zeigarnik, zeigarnikDuration } from "./Zeigarnik/Zeigarnik";
 import { Serial, serialDuration } from "./Serial/Serial";
 import { Restorff, restorffDuration } from "./Restorff/Restorff";
+import { CORREA_FRAMES, VideoCorrea } from "./Perros/Correa";
+import { LADRA_FRAMES, VideoLadra } from "./Perros/Ladra";
+import { PIS_FRAMES, VideoPis } from "./Perros/Pis";
+import { LogoPerfil, PortadaPerro } from "./Perros/Portada";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Perros">
+        <Composition id="PerroCorrea" component={VideoCorrea} durationInFrames={CORREA_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="PerroLadra" component={VideoLadra} durationInFrames={LADRA_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="PerroPis" component={VideoPis} durationInFrames={PIS_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="PortadaPerro" component={PortadaPerro} defaultProps={{ v: "correa" as const }} durationInFrames={120} fps={30} width={1080} height={1920} />
+        <Still id="LogoPerfil" component={LogoPerfil} width={1080} height={1080} />
+      </Folder>
       <Folder name="Elements">
         <Composition
           id="Logo"

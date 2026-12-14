@@ -1,0 +1,8 @@
+[Parsed_volumedetect_0 @ 0x562801e04dc0] mean_volume: -15.5 dB
+[Parsed_volumedetect_0 @ 0x562801e04dc0] max_volume: 0.0 dB
+    I:         -13.1 LUFS
+    LRA:         1.7 LU
+    Peak:        0.0 dBFS
+Silencios (> 0,25 s, -35 dB):
+silence_start: 158.83	silence_end: 159.118
+silence_start: 160.173	silence_end: 163.143

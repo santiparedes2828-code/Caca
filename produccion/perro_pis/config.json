@@ -1,0 +1,41 @@
+{
+  "toma": "a",
+  "tempo": 1.08,
+  "musica": {
+    "bpm": 100,
+    "secciones": [
+      {
+        "desde": "inicio",
+        "modo": "misterio",
+        "tonica": 57,
+        "escala": "menor"
+      },
+      {
+        "desde": "uno",
+        "modo": "groove",
+        "tonica": 57,
+        "escala": "dorico"
+      },
+      {
+        "desde": "limpiar",
+        "modo": "tension",
+        "tonica": 57
+      },
+      {
+        "desde": "usa",
+        "modo": "brillo",
+        "tonica": 60
+      },
+      {
+        "desde": "comenta",
+        "modo": "cierre",
+        "tonica": 60,
+        "escala": "mayor"
+      }
+    ],
+    "golpes": [
+      "regañarlo",
+      "amoniaco"
+    ]
+  }
+}

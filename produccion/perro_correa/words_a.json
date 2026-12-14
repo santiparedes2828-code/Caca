@@ -1,0 +1,556 @@
+{
+ "words": [
+  {
+   "text": "¿Tu",
+   "start": 0.03,
+   "end": 0.187,
+   "type": "word"
+  },
+  {
+   "text": "perro",
+   "start": 0.207,
+   "end": 0.475,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 0.495,
+   "end": 0.653,
+   "type": "word"
+  },
+  {
+   "text": "arrastra",
+   "start": 0.673,
+   "end": 1.052,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 1.072,
+   "end": 1.229,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 1.249,
+   "end": 1.517,
+   "type": "word"
+  },
+  {
+   "text": "paseo?",
+   "start": 1.537,
+   "end": 1.805,
+   "type": "word"
+  },
+  {
+   "text": "Hay",
+   "start": 2.357,
+   "end": 2.508,
+   "type": "word"
+  },
+  {
+   "text": "una",
+   "start": 2.528,
+   "end": 2.787,
+   "type": "word"
+  },
+  {
+   "text": "razón…",
+   "start": 2.807,
+   "end": 3.065,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 3.484,
+   "end": 3.645,
+   "type": "word"
+  },
+  {
+   "text": "no",
+   "start": 3.665,
+   "end": 3.826,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 3.846,
+   "end": 4.007,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 4.027,
+   "end": 4.188,
+   "type": "word"
+  },
+  {
+   "text": "sea",
+   "start": 4.208,
+   "end": 4.369,
+   "type": "word"
+  },
+  {
+   "text": "rebelde.",
+   "start": 4.389,
+   "end": 4.776,
+   "type": "word"
+  },
+  {
+   "text": "Se",
+   "start": 5.306,
+   "end": 5.45,
+   "type": "word"
+  },
+  {
+   "text": "arregla",
+   "start": 5.47,
+   "end": 5.819,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 5.839,
+   "end": 5.983,
+   "type": "word"
+  },
+  {
+   "text": "dos",
+   "start": 6.003,
+   "end": 6.147,
+   "type": "word"
+  },
+  {
+   "text": "pasos.",
+   "start": 6.167,
+   "end": 6.414,
+   "type": "word"
+  },
+  {
+   "text": "Uno:",
+   "start": 6.936,
+   "end": 7.156,
+   "type": "word"
+  },
+  {
+   "text": "si",
+   "start": 7.63,
+   "end": 7.776,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 7.796,
+   "end": 7.941,
+   "type": "word"
+  },
+  {
+   "text": "correa",
+   "start": 7.961,
+   "end": 8.21,
+   "type": "word"
+  },
+  {
+   "text": "se",
+   "start": 8.23,
+   "end": 8.375,
+   "type": "word"
+  },
+  {
+   "text": "tensa,",
+   "start": 8.395,
+   "end": 8.644,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 8.896,
+   "end": 9.054,
+   "type": "word"
+  },
+  {
+   "text": "paras.",
+   "start": 9.074,
+   "end": 9.343,
+   "type": "word"
+  },
+  {
+   "text": "Quieto,",
+   "start": 9.753,
+   "end": 9.974,
+   "type": "word"
+  },
+  {
+   "text": "como",
+   "start": 10.359,
+   "end": 10.561,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 10.581,
+   "end": 10.699,
+   "type": "word"
+  },
+  {
+   "text": "árbol.",
+   "start": 10.719,
+   "end": 10.921,
+   "type": "word"
+  },
+  {
+   "text": "Sin",
+   "start": 11.21,
+   "end": 11.399,
+   "type": "word"
+  },
+  {
+   "text": "tirones",
+   "start": 11.419,
+   "end": 11.871,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 11.891,
+   "end": 12.081,
+   "type": "word"
+  },
+  {
+   "text": "sin",
+   "start": 12.101,
+   "end": 12.29,
+   "type": "word"
+  },
+  {
+   "text": "gritos.",
+   "start": 12.31,
+   "end": 12.631,
+   "type": "word"
+  },
+  {
+   "text": "Dos:",
+   "start": 13.207,
+   "end": 13.607,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 13.96,
+   "end": 14.102,
+   "type": "word"
+  },
+  {
+   "text": "cuanto",
+   "start": 14.122,
+   "end": 14.366,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 14.386,
+   "end": 14.527,
+   "type": "word"
+  },
+  {
+   "text": "correa",
+   "start": 14.547,
+   "end": 14.791,
+   "type": "word"
+  },
+  {
+   "text": "se",
+   "start": 14.811,
+   "end": 14.952,
+   "type": "word"
+  },
+  {
+   "text": "afloja,",
+   "start": 14.972,
+   "end": 15.317,
+   "type": "word"
+  },
+  {
+   "text": "premio",
+   "start": 15.536,
+   "end": 15.752,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 15.772,
+   "end": 15.898,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 15.918,
+   "end": 16.044,
+   "type": "word"
+  },
+  {
+   "text": "lado…",
+   "start": 16.064,
+   "end": 16.28,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 16.605,
+   "end": 16.755,
+   "type": "word"
+  },
+  {
+   "text": "sigues",
+   "start": 16.775,
+   "end": 17.032,
+   "type": "word"
+  },
+  {
+   "text": "caminando.",
+   "start": 17.052,
+   "end": 17.522,
+   "type": "word"
+  },
+  {
+   "text": "Hazlo",
+   "start": 18.022,
+   "end": 18.301,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 18.321,
+   "end": 18.484,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 18.504,
+   "end": 18.783,
+   "type": "word"
+  },
+  {
+   "text": "paseo.",
+   "start": 18.803,
+   "end": 19.081,
+   "type": "word"
+  },
+  {
+   "text": "¿Y",
+   "start": 19.654,
+   "end": 19.787,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 19.807,
+   "end": 19.939,
+   "type": "word"
+  },
+  {
+   "text": "razón?",
+   "start": 19.959,
+   "end": 20.188,
+   "type": "word"
+  },
+  {
+   "text": "Cada",
+   "start": 20.788,
+   "end": 21.058,
+   "type": "word"
+  },
+  {
+   "text": "vez",
+   "start": 21.078,
+   "end": 21.237,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 21.257,
+   "end": 21.415,
+   "type": "word"
+  },
+  {
+   "text": "tiraba",
+   "start": 21.435,
+   "end": 21.817,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 21.837,
+   "end": 21.995,
+   "type": "word"
+  },
+  {
+   "text": "tú",
+   "start": 22.015,
+   "end": 22.174,
+   "type": "word"
+  },
+  {
+   "text": "avanzabas,",
+   "start": 22.194,
+   "end": 22.687,
+   "type": "word"
+  },
+  {
+   "text": "aprendía",
+   "start": 22.707,
+   "end": 23.088,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 23.108,
+   "end": 23.267,
+   "type": "word"
+  },
+  {
+   "text": "tirar",
+   "start": 23.287,
+   "end": 23.557,
+   "type": "word"
+  },
+  {
+   "text": "funciona.",
+   "start": 23.577,
+   "end": 23.958,
+   "type": "word"
+  },
+  {
+   "text": "Ahora",
+   "start": 24.522,
+   "end": 24.861,
+   "type": "word"
+  },
+  {
+   "text": "aprende",
+   "start": 24.881,
+   "end": 25.22,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 25.24,
+   "end": 25.38,
+   "type": "word"
+  },
+  {
+   "text": "contrario:",
+   "start": 25.4,
+   "end": 25.739,
+   "type": "word"
+  },
+  {
+   "text": "correa",
+   "start": 26.125,
+   "end": 26.459,
+   "type": "word"
+  },
+  {
+   "text": "floja,",
+   "start": 26.479,
+   "end": 26.813,
+   "type": "word"
+  },
+  {
+   "text": "avanza.",
+   "start": 27.06,
+   "end": 27.48,
+   "type": "word"
+  },
+  {
+   "text": "Estoy",
+   "start": 28.107,
+   "end": 28.367,
+   "type": "word"
+  },
+  {
+   "text": "armando",
+   "start": 28.387,
+   "end": 28.754,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 28.774,
+   "end": 28.926,
+   "type": "word"
+  },
+  {
+   "text": "guía",
+   "start": 28.946,
+   "end": 29.098,
+   "type": "word"
+  },
+  {
+   "text": "completa,",
+   "start": 29.118,
+   "end": 29.486,
+   "type": "word"
+  },
+  {
+   "text": "paso",
+   "start": 29.506,
+   "end": 29.765,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 29.785,
+   "end": 29.937,
+   "type": "word"
+  },
+  {
+   "text": "paso.",
+   "start": 29.957,
+   "end": 30.217,
+   "type": "word"
+  },
+  {
+   "text": "Comenta",
+   "start": 30.58,
+   "end": 30.903,
+   "type": "word"
+  },
+  {
+   "text": "GUÍA",
+   "start": 30.923,
+   "end": 31.055,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 31.075,
+   "end": 31.208,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 31.228,
+   "end": 31.36,
+   "type": "word"
+  },
+  {
+   "text": "aviso",
+   "start": 31.38,
+   "end": 31.703,
+   "type": "word"
+  },
+  {
+   "text": "cuando",
+   "start": 31.723,
+   "end": 31.951,
+   "type": "word"
+  },
+  {
+   "text": "esté.",
+   "start": 31.971,
+   "end": 32.198,
+   "type": "word"
+  }
+ ]
+}
